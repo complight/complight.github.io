@@ -33,95 +33,67 @@ Our stories are not limited to those reported here, and many more remain in the 
 For a complete list of our publications, visit [the publications page of Kaan](https://www.kaanaksit.com/publications/).
 
 ## Highlights
-A quick look at some of the projects that carried 2026.
-Each image is a figure from one of the works reported further down, and each tile links to its project page.
+A quick look at some of the projects that carried 2026, through photographs from our visits to the 2026 conferences.
+Each photograph links to its project page.
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; margin: 18px 0 24px 0;">
+<div style="margin: 18px 0 8px 0;">
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/complex_valued_2d_gaussians/" style="display: block;">
-    <img src="../../publications/media/cv2dgs_motivation.png" alt="Complex-valued 2D Gaussian representation for computer-generated holography" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Complex-Valued 2D Gaussian Representation for Computer-Generated Holography<br><span style="font-size: 0.85rem; opacity: 0.8;">ECCV 2026</span></figcaption>
-</figure>
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 1.45;">Complex-Valued Holographic Radiance Fields<br><span style="font-size: 0.85rem; opacity: 0.78;">ACM TOG, presented at SIGGRAPH 2026</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_001.png" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_002.png" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_003.jpg" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_004.jpg" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_005.jpg" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_006.png" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block; line-height: 0;"><img src="../../publications/media/compval_gallery_007.jpg" alt="Complex-Valued Holographic Radiance Fields at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block;">
-    <img src="../../publications/media/compval_gallery_004.jpg" alt="A photograph from the SIGGRAPH 2026 conference visit" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Complex-Valued Holographic Radiance Fields<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM TOG, presented at SIGGRAPH 2026</span></figcaption>
-</figure>
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/clustercodebook2DGS/" style="display: block; line-height: 1.45;">Clustered Codebook Quantization for 2D Gaussian-based Image Compression<br><span style="font-size: 0.85rem; opacity: 0.78;">ACM SIGGRAPH 2026</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/clustercodebook2DGS/" style="display: block; line-height: 0;"><img src="../../publications/media/runze_at_sig26.jpg" alt="Runze (Aiden) Cheng at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/clustercodebook2DGS/" style="display: block; line-height: 0;"><img src="../../publications/media/runze_yicheng_kaan_at_sig26.jpg" alt="Runze (Aiden) Cheng, Yicheng Zhan, and Kaan Akşit at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/clustercodebook2DGS/" style="display: block;">
-    <img src="../../publications/media/runze_yicheng_kaan_at_sig26.jpg" alt="Runze (Aiden) Cheng, Yicheng Zhan, and Kaan Akşit at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Clustered Codebook Quantization for 2D Gaussian-based Image Compression<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH 2026</span></figcaption>
-</figure>
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/compressing_double_phase_gs/" style="display: block; line-height: 1.45;">Compressing Double Phase Holograms using 2D Gaussians<br><span style="font-size: 0.85rem; opacity: 0.78;">Eurographics 2026</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/compressing_double_phase_gs/" style="display: block; line-height: 0;"><img src="../../publications/media/compressing_2dgs_001.jpg" alt="Compressing Double Phase Holograms using 2D Gaussians at Eurographics 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/compressing_double_phase_gs/" style="display: block; line-height: 0;"><img src="../../publications/media/compressing_2dgs_002.jpg" alt="Compressing Double Phase Holograms using 2D Gaussians at Eurographics 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/compressing_double_phase_gs/" style="display: block;">
-    <img src="../../publications/media/compressing_2dgs_001.jpg" alt="A photograph from the Eurographics 2026 conference visit" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Compressing Double Phase Holograms using 2D Gaussians<br><span style="font-size: 0.85rem; opacity: 0.8;">Eurographics 2026</span></figcaption>
-</figure>
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/heartian/" style="display: block; line-height: 1.45;">Heartian. Physiology-Aware Relightable Gaussian Head Avatar<br><span style="font-size: 0.85rem; opacity: 0.78;">ACM SIGGRAPH Asia 2026</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/heartian/" style="display: block; line-height: 0;"><img src="../../publications/media/sigasia26_dinner.jpg" alt="Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, Haolong Wang, and Jin-Hyeong Park at dinner in Kuala Lumpur, Malaysia" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/heartian/" style="display: block;">
-    <img src="../../publications/media/heartian_teaser.png" alt="Heartian physiology aware relightable Gaussian head avatar" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Heartian. Physiology-Aware Relightable Gaussian Head Avatar<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
-</figure>
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/text_guided_video_anomaly_understanding/" style="display: block; line-height: 1.45;">Text-guided Fine-Grained Video Anomaly Understanding<br><span style="font-size: 0.85rem; opacity: 0.78;">CVPR 2026, Workshop on Subtle Visual Computing</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/text_guided_video_anomaly_understanding/" style="display: block; line-height: 0;"><img src="../../publications/media/T-VAU_Best_Paper_Honorable_Mention_Award.png" alt="Best Paper Honorable Mention award at CVPR 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/text_guided_video_anomaly_understanding/" style="display: block;">
-    <img src="../../publications/media/T-VAU_Best_Paper_Honorable_Mention_Award.png" alt="Best Paper Honorable Mention award at CVPR 2026" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Text-guided Fine-Grained Video Anomaly Understanding<br><span style="font-size: 0.85rem; opacity: 0.8;">CVPR 2026, Workshop on Subtle Visual Computing</span></figcaption>
-</figure>
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/physiolatent/" style="display: block; line-height: 1.45;">Editing Physiological Signals in Videos Using Latent Representations<br><span style="font-size: 0.85rem; opacity: 0.78;">CVPR 2026, Workshop on Subtle Visual Computing</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/physiolatent/" style="display: block; line-height: 0;"><img src="../../publications/media/physiolatent_accepted_papers.jpg" alt="PhysioLatent accepted papers at CVPR 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/physiolatent/" style="display: block;">
-    <img src="../../publications/media/physiolatent_accepted_papers.jpg" alt="PhysioLatent accepted papers at CVPR 2026" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Editing Physiological Signals in Videos Using Latent Representations<br><span style="font-size: 0.85rem; opacity: 0.8;">CVPR 2026, Workshop on Subtle Visual Computing</span></figcaption>
-</figure>
-
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2708" style="display: block;">
-    <img src="../../publications/media/ar_microscope.jpg" alt="All-optical selective target highlighting for augmented reality microscopy" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">All-optical Selective Target Highlighting for Augmented Reality Microscopy<br><span style="font-size: 0.85rem; opacity: 0.8;">Optics Continuum, 2026, cover of the issue</span></figcaption>
-</figure>
-
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/gaussian_steganography/" style="display: block;">
-    <img src="../../publications/media/tc147/figure2.png" alt="Gaussian image steganography via parameter domain keyed embeddings" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Gaussian Image Steganography via Parameter-Domain Keyed Embeddings<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
-</figure>
-
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/" style="display: block;">
-    <img src="../../publications/media/qwp_hologram_teaser.png" alt="Hologram representation via quadratic phase Gaussian splatting" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Hologram Representation via Quadratic Phase Gaussian Splatting<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
-</figure>
-
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="../../publications/prompt_driven_color_accessibility/" style="display: block;">
-    <img src="../../publications/media/generative_colorblind_teaser.jpg" alt="Prompt driven color accessibility evaluation in diffusion based image generation" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
-</figure>
-
-<figure style="margin: 0; display: flex; flex-direction: column;">
-  <a href="https://owenl-520.github.io/eyewear.html" style="display: block;">
-    <img src="../../publications/media/eyewear_lens_placement_teaser.png" alt="Automatic lens placement for personalized 3D printed eyewear" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
-  </a>
-  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Automatic Lens Placement for Personalized 3D Printed Eyewear<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SCF 2026</span></figcaption>
-</figure>
-
+  <div style="margin: 0 0 30px 0;">
+    <a href="../../publications/gaussian_steganography/" style="display: block; line-height: 1.45;">Gaussian Image Steganography via Parameter-Domain Keyed Embeddings<br><span style="font-size: 0.85rem; opacity: 0.78;">ACM SIGGRAPH Asia 2026</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="../../publications/gaussian_steganography/" style="display: block; line-height: 0;"><img src="../../publications/media/sigasia26_dinner.jpg" alt="Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, Haolong Wang, and Jin-Hyeong Park at dinner in Kuala Lumpur, Malaysia" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
 </div>
 
 ## Yicheng Zhan
