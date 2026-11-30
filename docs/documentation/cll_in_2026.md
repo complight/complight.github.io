@@ -4,6 +4,7 @@ _Written by [Kaan Akşit](https://kaanaksit.com), 15 December 2026_
 
 ## A year at a glance: 2026
 <center>
+<img height="100" width="100" src="../../media/acm_siggraph_asia_2026_mark.png" class="off-glb">
 <img height="100" width="100" src="../../media/acm.png" class="off-glb">
 <img height="100" width="100" src="../../media/computer_vision_foundation.png" class="off-glb">
 <img height="100" width="100" src="../../media/eurographics.png" class="off-glb">
@@ -13,13 +14,115 @@ _Written by [Kaan Akşit](https://kaanaksit.com), 15 December 2026_
 </center>
 
 [**Computational Light Laboratory**](https://complightlab.com) continues its journey under the leadership of [Kaan Akşit](https://kaanaksit.com).
-Our students and interns carried ambitious ideas into high-impact publications at leading venues, including ACM SIGGRAPH 2026, ACM Transactions on Graphics, the European Conference on Computer Vision (ECCV 2026), Eurographics 2026, and the Conference on Computer Vision and Pattern Recognition (CVPR) 2026.
-This work advanced the frontiers of computational displays, perceptual graphics, and deep learning for imaging.
-Kaan also represents the laboratory on the wider stage, with an invited talk at the Society of Information Display Display Week 2026, an invited talk and a panel at Optica's Frontiers in Optics 2026, an invited webinar for the Optica student chapter of California Polytechnic State University, and an article for Optica.
+Our students and interns carried ambitious ideas into high-impact publications at leading venues, including ACM SIGGRAPH 2026, ACM Transactions on Graphics, the European Conference on Computer Vision (ECCV 2026), Eurographics 2026, the Conference on Computer Vision and Pattern Recognition (CVPR) 2026, ACM SIGGRAPH Asia 2026, and ACM SCF 2026.
+Our work advanced the frontiers of computational displays, perceptual graphics, and deep learning for imaging.
+
+Several of our 2026 results were carried by collaborators who work across borders.
+A Master's student at Medipol University in Türkiye led one, and a BSc student at East China University of Science and Technology in China led another.
+Both were developed with the laboratory.
+When a student in Istanbul and a student in Shanghai can each carry a project to a leading venue, it shows what collaboration across the globe can achieve.
+
+We are also grateful to Anthropic for a $10,000 credit donation.
+We used these credits to run experiments with the most advanced models, including Claude Fable 5.2.
+
+Kaan also represents the laboratory on the wider stage.
+The year brought an invited talk at the Society of Information Display Display Week 2026, an invited talk and a panel at the Frontiers in Optics 2026, an invited webinar for the Optica student chapter of California Polytechnic State University, an invited seminar at Cardiff University, short talks at the UCL Photonics Society X Thorlabs event, an invited talk at the Voices of XR speaker series at the University of Rochester, and articles for Optica.
 
 This document introduces a selection of our 2026 work and the people behind it.
 Our stories are not limited to those reported here, and many more remain in the works.
 For a complete list of our publications, visit [the publications page of Kaan](https://www.kaanaksit.com/publications/).
+
+## Highlights
+A quick look at some of the projects that carried 2026.
+Each image is a figure from one of the works reported further down, and each tile links to its project page.
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; margin: 18px 0 24px 0;">
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/complex_valued_2d_gaussians/" style="display: block;">
+    <img src="../../publications/media/cv2dgs_motivation.png" alt="Complex-valued 2D Gaussian representation for computer-generated holography" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Complex-Valued 2D Gaussian Representation for Computer-Generated Holography<br><span style="font-size: 0.85rem; opacity: 0.8;">ECCV 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/complex_valued_holographic_radiance_fields/" style="display: block;">
+    <img src="../../publications/media/compval_gallery_004.jpg" alt="A photograph from the SIGGRAPH 2026 conference visit" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Complex-Valued Holographic Radiance Fields<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM TOG, presented at SIGGRAPH 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/clustercodebook2DGS/" style="display: block;">
+    <img src="../../publications/media/runze_yicheng_kaan_at_sig26.jpg" alt="Runze (Aiden) Cheng, Yicheng Zhan, and Kaan Akşit at SIGGRAPH 2026" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Clustered Codebook Quantization for 2D Gaussian-based Image Compression<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/compressing_double_phase_gs/" style="display: block;">
+    <img src="../../publications/media/compressing_2dgs_001.jpg" alt="A photograph from the Eurographics 2026 conference visit" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Compressing Double Phase Holograms using 2D Gaussians<br><span style="font-size: 0.85rem; opacity: 0.8;">Eurographics 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/heartian/" style="display: block;">
+    <img src="../../publications/media/heartian_teaser.png" alt="Heartian physiology aware relightable Gaussian head avatar" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Heartian. Physiology-Aware Relightable Gaussian Head Avatar<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/text_guided_video_anomaly_understanding/" style="display: block;">
+    <img src="../../publications/media/T-VAU_Best_Paper_Honorable_Mention_Award.png" alt="Best Paper Honorable Mention award at CVPR 2026" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Text-guided Fine-Grained Video Anomaly Understanding<br><span style="font-size: 0.85rem; opacity: 0.8;">CVPR 2026, Workshop on Subtle Visual Computing</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/physiolatent/" style="display: block;">
+    <img src="../../publications/media/physiolatent_accepted_papers.jpg" alt="PhysioLatent accepted papers at CVPR 2026" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Editing Physiological Signals in Videos Using Latent Representations<br><span style="font-size: 0.85rem; opacity: 0.8;">CVPR 2026, Workshop on Subtle Visual Computing</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2708" style="display: block;">
+    <img src="../../publications/media/ar_microscope.jpg" alt="All-optical selective target highlighting for augmented reality microscopy" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">All-optical Selective Target Highlighting for Augmented Reality Microscopy<br><span style="font-size: 0.85rem; opacity: 0.8;">Optics Continuum, 2026, cover of the issue</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/gaussian_steganography/" style="display: block;">
+    <img src="../../publications/media/tc147/figure2.png" alt="Gaussian image steganography via parameter domain keyed embeddings" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Gaussian Image Steganography via Parameter-Domain Keyed Embeddings<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/" style="display: block;">
+    <img src="../../publications/media/qwp_hologram_teaser.png" alt="Hologram representation via quadratic phase Gaussian splatting" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Hologram Representation via Quadratic Phase Gaussian Splatting<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="../../publications/prompt_driven_color_accessibility/" style="display: block;">
+    <img src="../../publications/media/generative_colorblind_teaser.jpg" alt="Prompt driven color accessibility evaluation in diffusion based image generation" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SIGGRAPH Asia 2026</span></figcaption>
+</figure>
+
+<figure style="margin: 0; display: flex; flex-direction: column;">
+  <a href="https://owenl-520.github.io/eyewear.html" style="display: block;">
+    <img src="../../publications/media/eyewear_lens_placement_teaser.png" alt="Automatic lens placement for personalized 3D printed eyewear" style="width: 100%; height: 240px; object-fit: contain; display: block;" loading="lazy">
+  </a>
+  <figcaption style="margin-top: 10px; font-size: 0.9rem; line-height: 1.45;">Automatic Lens Placement for Personalized 3D Printed Eyewear<br><span style="font-size: 0.85rem; opacity: 0.8;">ACM SCF 2026</span></figcaption>
+</figure>
+
+</div>
 
 ## Yicheng Zhan
 [**Yicheng Zhan**](https://albertgary.github.io/) is a Ph.D. student in the Computational Light Laboratory at the University College London.
@@ -63,7 +166,9 @@ For more technical details, including the manuscript, supplementary materials, a
 
 ## Runze (Aiden) Cheng
 [**Runze (Aiden) Cheng**](https://aidcheng.github.io/) is a Master's student at the University of Cambridge and a collaborator in our laboratory.
-In 2026, Aiden led the design of a clustered codebook scheme for compressing 2D Gaussian image representations, and his work was presented at ACM SIGGRAPH 2026.
+In 2026, Aiden led the design of a clustered codebook scheme for compressing 2D Gaussian image representations as part of his bachelor thesis at the University College London.
+His work was presented at ACM SIGGRAPH 2026.
+Aiden is also a coauthor of [Gaussian Image Steganography via Parameter-Domain Keyed Embeddings](../publications/gaussian_steganography.md), a technical communication at ACM SIGGRAPH Asia 2026.
 
 ### Clustered Codebook Quantization for 2D Gaussian-based Image Compression
 !!! example end "[**Clustered Codebook Quantization for 2D Gaussian-based Image Compression**](../publications/clustercodebook2DGS.md)"
@@ -88,12 +193,13 @@ For more technical details, including the manuscript, poster, and code, visit th
 ## Xiaoyue (Merry) Fan
 [**Xiaoyue (Merry) Fan**](https://merryxyfan.github.io/) is a Master's student at the University College London and a collaborator in our laboratory.
 In 2026, Merry built a double-phase hologram compression method on 2D Gaussians, and the work was accepted to Eurographics 2026.
+She also led [a physiology-aware relightable Gaussian head avatar](../publications/heartian.md), which was presented at ACM SIGGRAPH Asia 2026.
 
 ### Compressing Double Phase Holograms using 2D Gaussians
 !!! example end "[**Compressing Double Phase Holograms using 2D Gaussians**](../publications/compressing_double_phase_gs.md)"
     Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Amrita Mazumdar](https://amritamaz.net/), and [Kaan Akşit](https://kaanaksit.com).
 
-    Accepted to the poster program at Eurographics 2026, to be presented in Aachen, Germany.
+    Presented at the poster program at Eurographics 2026 in Aachen, Germany, on 4 to 8 May 2026.
 
 <figure markdown>
   ![Compressing double phase holograms using 2D Gaussians](../publications/media/compress_dph_2dgs_teaser.png){ width="900" }
@@ -105,9 +211,28 @@ Merry decomposes phase-only holograms into two components based on their intrins
 In the best case, their approach reduces the number of primitives to 3% of the baseline, achieving a 26% compression ratio, while preserving a mean PSNR of 43.39 dB in the reconstructed scenes.
 For more technical details, including the manuscript, poster, and code, visit the [project website](../publications/compressing_double_phase_gs.md).
 
+### 💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar
+!!! example end "[**💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar**](../publications/heartian.md)"
+    Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Jose Echevarria](https://www.jiechevarria.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), and [Kaan Akşit](https://kaanaksit.com).
+
+    Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
+
+<figure markdown>
+  ![Heartian physiology-aware relightable Gaussian head avatar](../publications/media/heartian_teaser.png){ width="900" }
+  <figcaption>Our avatar learns per-frame albedo modulation of facial skin-region Gaussians to encode remote photoplethysmography signals within a relightable head representation.</figcaption>
+</figure>
+
+Gaussian head avatars typically treat facial appearance as temporally static, and they omit the subtle skin-color variation driven by the cardiac cycle.
+Merry and the team build Heartian, which learns per-frame albedo modulation of facial skin-region Gaussians inside a relightable head avatar to encode remote photoplethysmography signals.
+The method models the cardiac waveform as the sum of two Gaussian functions, and it adds a lightweight MLP for per-frame spatial residuals.
+Across 152 stationary recordings, attribute-space recovery of the embedded signal reaches a heart-rate mean absolute error of 0.29 bpm.
+The signal remains detectable after rendering, and the best tested configuration recovers heart rate from rendered avatars at a mean absolute error of 0.97 bpm, with a negligible average PSNR degradation of 0.005 dB.
+For more technical details, including the manuscript, supplementary materials, and code, visit the [project website](../publications/heartian.md).
+
 ## Jihao (Geo) Gu
-[**Jihao (Geo) Gu**](https://momiji-bit.github.io/) is a collaborator in the Computational Light Laboratory.
+[**Jihao (Geo) Gu**](https://momiji-bit.github.io/) is a 2025 alumnus of the Computational Light Laboratory who returned as a research intern.
 In 2026, Jihao proposed a text-guided framework for understanding subtle video anomalies, and the work received an honorable mention award at a CVPR 2026 workshop.
+Jihao is also continuing his Ph.D. studies at the University College London under the supervision of [He Wang](https://drhewang.com/).
 
 ### Text-guided Fine-Grained Video Anomaly Understanding
 !!! example end "[**Text-guided Fine-Grained Video Anomaly Understanding**](../publications/text_guided_video_anomaly_understanding.md)"
@@ -129,7 +254,7 @@ Their experiments show consistent gains in anomaly localization and textual reas
 For more technical details, including the manuscript, code, and dataset, visit the [project website](../publications/text_guided_video_anomaly_understanding.md).
 
 ## Tianwen Zhou
-[**Tianwen Zhou**](https://zhoutianwen.com/) is a collaborator in the Computational Light Laboratory.
+[**Tianwen Zhou**](https://zhoutianwen.com/) is a 2025 alumnus of the Computational Light Laboratory.
 In 2026, Tianwen built a learned framework for editing physiological signals in video while preserving visual fidelity, and the work was presented at a CVPR 2026 workshop.
 
 ### Editing Physiological Signals in Videos Using Latent Representations
@@ -170,23 +295,107 @@ Leveraging the shift-invariant property of Fourier optical systems, their masks 
 The result enables continuous real-time observation based on object size or shape.
 For the full article, visit the [publisher site](https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2708).
 
+## Tong Wu
+[**Tong Wu**](https://tongwu-research.github.io/) is a BSc student at East China University of Science and Technology and a collaborator in the Computational Light Laboratory.
+In 2026, Tong led a steganography method that hides messages in the parameters of 2D Gaussian image representations, and the work was presented at ACM SIGGRAPH Asia 2026.
+
+### Gaussian Image Steganography via Parameter-Domain Keyed Embeddings
+!!! example end "[**Gaussian Image Steganography via Parameter-Domain Keyed Embeddings**](../publications/gaussian_steganography.md)"
+    Presented by [Tong Wu](https://tongwu-research.github.io/), [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), and [Kaan Akşit](https://kaanaksit.com).
+
+    Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
+
+<figure markdown>
+  ![Gaussian image steganography via parameter-domain keyed embeddings](../publications/media/tc147/figure2.png){ width="900" }
+  <figcaption>Our method embeds a message in the parameters of a 2D Gaussian representation, and the figure shows source images, clean Gaussian fits, and embedded reconstructions.</figcaption>
+</figure>
+
+Instead of changing the pixels of a finished image, Tong and the team embed a short message in the parameters of an image-space 2D Gaussian representation.
+A clean representation is fitted to the source image, a secret key defines candidate parameter changes, and a cost-aware assignment chooses edits that encode the message while limiting their effect on the rendered image.
+For a fixed 8-bit payload, the message is recovered exactly on all 112 held-out natural images, each represented by 4,096 Gaussians, with a mean PSNR drop of 0.009 dB.
+For more technical details, including the manuscript, supplementary materials, and code, visit the [project website](../publications/gaussian_steganography.md).
+
+## Haolong Wang
+[**Haolong Wang**](https://gsmark36.github.io/) is a Ph.D. student at Swansea University and a collaborator in the Computational Light Laboratory.
+In 2026, Haolong proposed a hologram representation that augments 2D Gaussians with a learnable quadratic phase, and the work was presented at ACM SIGGRAPH Asia 2026.
+
+### Hologram Representation via Quadratic Phase Gaussian Splatting
+!!! example end "[**Hologram Representation via Quadratic Phase Gaussian Splatting**](https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/)"
+    Presented by [Haolong Wang](https://gsmark36.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Kaan Akşit](https://kaanaksit.com), and [Simeng Qiu](https://qsimeng.github.io/).
+
+    Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
+
+<figure markdown>
+  ![Hologram representation via quadratic phase Gaussian splatting](../publications/media/qwp_hologram_teaser.png){ width="900" }
+  <figcaption>Our method augments each 2D Gaussian primitive with a quadratic phase profile that acts like a virtual lens and sharpens holographic reconstructions.</figcaption>
+</figure>
+
+Haolong and the team introduce the Complex-Valued Quadratic Phase Gaussian (CVQPG), which augments each 2D Gaussian primitive with a quadratic phase profile controlled by a single learnable curvature parameter.
+The profile acts like a virtual lens per primitive, and it gives the representation wave properties that a planar Gaussian cannot express.
+Against the planar Gaussian baseline, the method improves the average PSNR of holographic reconstructions by 0.19 dB in RGB and 0.33 dB in grayscale at equal primitive counts.
+A frequency-domain analysis shows that the gain concentrates in the mid-to-high frequency band, where the reconstruction MSE drops by up to 11% in RGB and 22% in grayscale.
+For more technical details, including the manuscript, supplementary materials, and code, visit the [project website](https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/).
+
+## Xinyao Zhuang
+[**Xinyao Zhuang**](https://www.linkedin.com/in/xinyao-zhuang-silvianz/) is a Master's student at the University College London and a 2025 alumnus of the laboratory.
+In 2026, Xinyao introduced a prompt-driven evaluation of color accessibility in diffusion-based image generation, and the work was presented at ACM SIGGRAPH Asia 2026.
+
+### Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models
+!!! example end "[**Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models**](../publications/prompt_driven_color_accessibility.md)"
+    Presented by [Xinyao Zhuang](https://www.linkedin.com/in/xinyao-zhuang-silvianz/), [Jose Echevarria](https://www.jiechevarria.com/), and [Kaan Akşit](https://kaanaksit.com).
+
+    Presented at the poster program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
+
+<figure markdown>
+  ![Prompt-driven color accessibility evaluation in diffusion-based image generation models](../publications/media/generative_colorblind_teaser.jpg){ width="900" }
+  <figcaption>Our CVDLoss metric compares an image and its Color Vision Deficiency simulation to measure the loss of structural detail.</figcaption>
+</figure>
+
+Xinyao and the team ask whether prompting a diffusion model makes its generated images more accessible to users with Color Vision Deficiencies.
+The work systematically evaluates images generated by a common pretrained diffusion model, and it introduces CVDLoss, a gradient-based metric that measures the loss of structural detail between an image and its Color Vision Deficiency simulation.
+The metric is validated against a daltonization method.
+Applying CVDLoss to the model outputs shows that accessibility-focused prompts do not reliably make generated images more accessible, and this result establishes CVDLoss as an evaluation tool for accessibility-aware image generation.
+For more technical details, including the manuscript, poster, arXiv preprint, and code, visit the [project website](../publications/prompt_driven_color_accessibility.md).
+
+## Qian Liu
+[**Qian Liu**](https://owenl-520.github.io/) is a Master's student at the University College London.
+In 2026, Qian built a pipeline that automatically places lenses in 3D printed eyewear from smartphone photographs of a face, and the work was presented at ACM SCF 2026.
+He also defended his master thesis on the same project during the MSc viva day in September.
+
+### Automatic Lens Placement for Personalized 3D Printed Eyewear
+!!! example end "[**Automatic Lens Placement for Personalized 3D Printed Eyewear**](https://owenl-520.github.io/eyewear.html)"
+    Presented by [Qian Liu](https://owenl-520.github.io/), [Ziyang Chen](https://ziyang.space/), [Kenan Bektaş](https://www.unisg.ch/en/personenverzeichnis/dc93dc3e-fad5-45ce-a9dd-fa7bf0b64cd9), [Mustafa Doga Dogan](https://www.dogadogan.com/), and [Kaan Akşit](https://kaanaksit.com).
+
+    Presented at the poster program at ACM SCF 2026 in Tokyo, Japan, on 6 to 8 December 2026.
+
+<figure markdown>
+  ![Automatic lens placement for personalized 3D printed eyewear](../publications/media/eyewear_lens_placement_teaser.png){ width="900" }
+  <figcaption>Our pipeline aligns lenses with the pupils of a 3D face model rebuilt from smartphone photographs of a face.</figcaption>
+</figure>
+
+Qian and the team propose a pipeline that automatically aligns lenses with the pupils for personalized 3D printed eyewear, in a collaboration between academic and industry partners at UCL, the University of St. Gallen, and Adobe Research.
+The method reconstructs a 3D face model from smartphone camera images, extracts facial landmarks, and uses the interpupillary distance to determine lens positions.
+It then refines the frame mesh with lattice-based deformation.
+The team validated the method by manufacturing a personalized 3D printed eyewear prototype for three test users, and all three reported a comfortable fit.
+For more technical details, including the manuscript and poster, visit the [project website](https://owenl-520.github.io/eyewear.html).
+
 ## Kaan Akşit
 In 2026, [**Kaan Akşit**](https://kaanaksit.com) represented the laboratory on the wider stage.
 Kaan also continues to serve as an Associate Editor for ACM Transactions on Graphics, and as a chair for the Optica Intelligent Interfaces and Display Technology group.
 Our doctoral students continued to advance their research, and [Ziyang Chen](https://ziyang.space/) also completed his viva voce examination during the year.
 
 ### Invited talk at the Society of Information Display Display Week 2026
-Kaan presented an invited talk titled **AI-Driven Optics, Catalyst of Future Computing, Imaging and Display Technology** at [Display Week 2026](https://www.displayweek.org/).
+Kaan presented an invited talk titled **AI-Driven Optics: Catalyst of Future Computing, Imaging & Display Technology** on 4 May 2026 at [Display Week 2026](https://www.displayweek.org/).
 The talk surveys how learned methods shape the next generation of imaging and display systems, from holographic rendering to perceptually guided graphics.
 
-### Invited talk and panel at Optica's Frontiers in Optics 2026
-Kaan presented an invited talk titled **Computational Imaging at the Interface of Artificial Intelligence and Hardware Development** (FTu1B.1) on 29 September 2026 at [Optica's Frontiers in Optics 2026](https://www.frontiersinoptics.com/).
+### Invited talk and panel at the Frontiers in Optics 2026
+Kaan presented an invited talk titled **Computational Imaging at the Interface of Artificial Intelligence and Hardware Development** (FTu1B.1) on 29 September 2026 at [the Frontiers in Optics 2026](https://www.frontiersinoptics.com/).
 He was also an invited panelist on 30 September 2026 in the panel **AI in Optical System Design**, hosted by Optica Silicon Valley and Optica Rochester.
 
 <figure markdown>
   ![](./optica_ai_panel_2026/optica_ai_panel_01.jpg){ width="400", align=left }
   ![](./optica_ai_panel_2026/optica_ai_panel_02.jpg){ width="400", align=left }
-  <figcaption>The panel AI in Optical System Design at Optica's Frontiers in Optics 2026.</figcaption>
+  <figcaption>The panel AI in Optical System Design at the Frontiers in Optics 2026.</figcaption>
 </figure>
 
 ### Invited webinar for the Optica student chapter of California Polytechnic State University
@@ -199,20 +408,38 @@ The session was hosted by [Isinsu Baylam Toker](https://www.optica.org/history/b
   <figcaption>Photographs from the webinar for the Optica student chapter of California Polytechnic State University.</figcaption>
 </figure>
 
-### An article for Optica
-Kaan also contributes an article for Optica on the role of learned methods in computational displays, computational imaging, and perceptual graphics.
+### Short talks at the UCL Photonics Society X Thorlabs event
+Kaan presented a short talk titled **Holography in Ten Minutes. A Crash Course in Computer Generated Holography and Gaussian Splatting** on 16 October 2026 at the [UCL Photonics Society X Thorlabs - Short Talks](https://www.ucl.ac.uk/engineering/news/2025/mar/new-ucl-photonics-society-foster-collaboration-and-innovation) event.
+
+### Invited seminar at Cardiff University
+Kaan presented an invited seminar titled **The Hologram as a Scene. Basics of Computer Generated Holography and the Rise of Gaussian Splatting** on 18 November 2026 for the [Visual Computing Research Section of Cardiff University](https://www.cardiff.ac.uk/).
+
+### Invited talk at the Voices of XR speaker series at the University of Rochester
+Kaan presented an invited talk titled **The Hologram as a Scene. Basics of Computer Generated Holography and the Rise of Gaussian Splatting** on 2 December 2026 at the [Voices of XR speaker series](https://events.rochester.edu/event/voices-of-xr-kaan-aksit) at the University of Rochester.
+
+### Articles for Optica
+Kaan also co-wrote two articles for the Optica Intelligent Interfaces and Display Technology group, together with [Kai-Han Chang](https://scholar.google.com/citations?user=qaKcyrYAAAAJ&hl=en), [Andrzej Kaczorowski](https://www.drandrzejka.com/), and [Yuge (Esther) Huang](https://www.linkedin.com/in/yuge-esther-huang-730740124/).
+On 17 August 2026, the group published [Luminance vs. Brightness: Understanding the Difference](optica_it_luminance_vs_brightness.md), a technical note that clarifies the difference between luminance, a measurable quantity in candelas per square metre, and brightness, a subjective experience.
+On 25 September 2026, the group published [They Still See Color](optica_it_color_vision_deficiency.md), an article that explains Color Vision Deficiency to a general readership.
 This work reflects our long-term commitment to understanding how humans perceive light, and how we can build displays and cameras with that understanding in mind.
 
-## Alumni
-Several of our students and interns completed their studies with us in 2026, and moved to new academic and professional opportunities.
-We are grateful for the effort they put in, and we wish them the best in their next chapters.
+### Webinar for the Optica Intelligent Interfaces and Display Technology group
+On 12 November 2026, the group hosted a webinar titled **Advancing Visual Experiences Through Perceptual Graphics and Metrics**.
+[Yuge (Esther) Huang](https://www.linkedin.com/in/yuge-esther-huang-730740124/) moderated the session, and Kenichiro Masaoka of NHK joined as an invited speaker.
 
-- [Efe Tekin](https://www.servetefetekin.com/) worked on agentic adaptive difficulty adjustment in auto-shooter games, and he will begin a Master of Science at Imperial College London.
-- [Joshua Soh](https://www.linkedin.com/in/joshua-soh-4a507533b/) worked on low-level image processing using agentic image editing workflows, and he will begin a Master of Science at Imperial College London.
+## Alumni
+In 2026, several of our students completed their theses with us and did a great job.
+The two we name here are only a selection, and the number of students who have completed their theses in our group goes well beyond them.
+
+- [Efe Tekin](https://www.servetefetekin.com/) completed his thesis on agentic adaptive difficulty adjustment in auto-shooter games, and will begin a Master of Science at Imperial College London.
+- [Joshua Soh](https://www.linkedin.com/in/joshua-soh-4a507533b/) completed his thesis on low-level image processing using agentic image editing workflows, and will begin a Master of Science at Imperial College London.
+
+We are grateful for the work they did, and we wish them the best in their next chapters.
 
 ## Visits
 A team of researchers from the Jena based research center of Huawei visited the Computational Light Laboratory on 17 September 2026.
-They discussed potential routes to collaborate on computational displays, computational imaging, and related systems.
+The team included Ouyang Xia, Parikshit Moitra, Fernando Munoz Fernandez, Ivan Prokopenkov, and Marek Neumann, among others.
+We had engaging conversations about the future of computing and optics, and discussed potential routes to collaborate on computational displays, computational imaging, and related systems.
 
 ### Huawei Jena research center
 [**Huawei Research Center Germany and Austria**](https://huaweiresearchcentergermanyaustria.teamtailor.com/)
@@ -240,13 +467,13 @@ Yuchen Xiang presented her thesis titled **A Three-Stage Large Language Model Fr
   ![Yuchen Xiang master viva presentation](./msc_sidc_vivas/msc_sidc_yuchen_xiang_presentation.jpg){ width="600" }
 </figure>
 
-Qian Liu presented his thesis titled **Personalized Eyewear Fitting Guided by Photogrammetry and Facial Landmarks**.
+Qian Liu presented his thesis titled **Automatic Lens Placement for Personalized 3D Printed Eyewear**.
 
 <figure markdown>
   ![Qian Liu master viva presentation](./msc_sidc_vivas/msc_sidc_qian_liu_presentation.jpg){ width="600" }
 </figure>
 
-Ziang Shi presented his thesis on **gameplay-native signals for AI-enabled player modelling**, covering keyboard and mouse actions, gameplay video, and game-state telemetry.
+Ziang Shi presented his thesis titled **Gameplay-Native Arousal State Recognition on AMuCS: Comparing Modalities and Fusion Strategies**.
 
 <figure markdown>
   ![Ziang Shi master viva presentation](./msc_sidc_vivas/msc_sidc_ziang_shi_presentation.jpg){ width="600" }
@@ -259,14 +486,6 @@ Group photographs from the viva day.
   ![](./msc_sidc_vivas/msc_sidc_vivas_group_002.jpg){ width="400", align=left }
   ![](./msc_sidc_vivas/msc_sidc_vivas_group_003.jpg){ width="400", align=left }
 </figure>
-
-## In progress
-The following 2026 results are still being finalized, and their full details, including titles, coauthors, and project pages, will be added to this document as soon as they are available.
-
-* [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/) with a technical communications paper at ACM SIGGRAPH Asia 2026.
-* [Tong Wu](https://tongwu-research.github.io/) with a technical communications paper at ACM SIGGRAPH Asia 2026.
-* Haolong with a technical communications paper at ACM SIGGRAPH Asia 2026.
-* [Xinyao Zhuang](https://www.linkedin.com/in/xinyao-zhuang-silvianz/) with a poster at ACM SIGGRAPH Asia 2026.
 
 ## Outreach
 We host a Slack group with more than 250 members.
