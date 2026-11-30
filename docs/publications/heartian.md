@@ -246,12 +246,13 @@ Furthermore, our strategy enables prescribed waveform and heart-rate control wit
 
 
 ## Photo gallery
-<!-- Here, we release photographs from our visit to the conference, highlighting parts of our Eurographics 2026 experience.
+
+Here, we release photographs from our visit to the conference, highlighting parts of our SIGGRAPH Asia 2026 experience.
 
 <figure markdown>
-  ![](./media/.jpg){ width="390", align=left }
-  ![](./media/.jpg){ width="390", align=left }
-</figure> -->
+  ![Dinner at SIGGRAPH Asia 2026](media/sigasia26_dinner.jpg){ width="620" }
+  <figcaption>Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, and Haolong Wang at dinner in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
 
 ## Relevant research works
 Here are relevant research works from the authors:

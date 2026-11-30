@@ -183,6 +183,15 @@ Every setting recovered the fixed 8-bit payload on all nine fits.
 Mean ΔPSNR nevertheless varied from 0.169 to 0.596 dB across the settings, compared with 0.398 dB at the baseline.
 Supplementary Section S7 and Table S3 report the individual results.
 
+## Photo gallery
+
+Here, we release photographs from our visit to the conference, highlighting parts of our SIGGRAPH Asia 2026 experience.
+
+<figure markdown>
+  ![Dinner at SIGGRAPH Asia 2026](media/sigasia26_dinner.jpg){ width="620" }
+  <figcaption>Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, and Haolong Wang at dinner in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
 ## Related Work
 
 Related projects and papers include:
