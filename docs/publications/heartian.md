@@ -250,8 +250,38 @@ Furthermore, our strategy enables prescribed waveform and heart-rate control wit
 Here, we release photographs from our visit to the conference, highlighting parts of our SIGGRAPH Asia 2026 experience.
 
 <figure markdown>
+  ![Xiaoyue (Merry) Fan presenting the Heartian talk](media/heartian_sigasia26_talk_01.jpg){ width="620" }
+  <figcaption>Xiaoyue (Merry) Fan presenting the Heartian talk at SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The motivation slide of the Heartian talk](media/heartian_sigasia26_talk_02.jpg){ width="620" }
+  <figcaption>The talk slide asking why Gaussian head avatars need rPPG signals.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The pipeline slide of the Heartian talk](media/heartian_sigasia26_talk_03.jpg){ width="620" }
+  <figcaption>The Heartian pipeline slide, from input avatars to the recovered rPPG waveforms.</figcaption>
+</figure>
+
+<figure markdown>
   ![Dinner at SIGGRAPH Asia 2026](media/sigasia26_dinner.jpg){ width="620" }
   <figcaption>Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, Haolong Wang, and Jin-Hyeong Park at dinner in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
+<figure markdown>
+  ![Printed instant photographs from SIGGRAPH Asia 2026](media/sigasia26_group_01.jpg){ width="620" }
+  <figcaption>Printed instant photographs of the group at the SIGGRAPH Asia 2026 welcome wall.</figcaption>
+</figure>
+
+<figure markdown>
+  ![Presenter badges from SIGGRAPH Asia 2026](media/sigasia26_group_02.jpg){ width="620" }
+  <figcaption>The group holding their SIGGRAPH Asia 2026 presenter badges.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The group in front of the SIGGRAPH Asia 2026 welcome wall](media/sigasia26_group_03.jpg){ width="620" }
+  <figcaption>The group in front of the SIGGRAPH Asia 2026 welcome wall in Kuala Lumpur, Malaysia.</figcaption>
 </figure>
 
 ## Relevant research works

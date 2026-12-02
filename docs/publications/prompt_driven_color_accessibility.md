@@ -72,6 +72,25 @@ We validate the metric against the CVD-ViT daltonization method, which optimizes
 ### Results
 Applying CVDLoss to the model outputs shows that accessibility-focused prompts do not reliably reduce perceptual loss, and they even reverse it in some categories. A prompt targeted at one deficiency does not consistently improve the corresponding simulated condition. This variability appears on both Stable Diffusion 3.5-large and FLUX.2 Klein 4B, so it is not specific to a single architecture. Current text-to-image models therefore do not yet translate natural-language accessibility instructions into predictable perceptual-structural improvements.
 
+## Photo gallery
+
+Here, we release photographs from our visit to the conference, highlighting parts of our SIGGRAPH Asia 2026 experience.
+
+<figure markdown>
+  ![Printed instant photographs from SIGGRAPH Asia 2026](media/sigasia26_group_01.jpg){ width="620" }
+  <figcaption>Printed instant photographs of the group at the SIGGRAPH Asia 2026 welcome wall.</figcaption>
+</figure>
+
+<figure markdown>
+  ![Presenter badges from SIGGRAPH Asia 2026](media/sigasia26_group_02.jpg){ width="620" }
+  <figcaption>The group holding their SIGGRAPH Asia 2026 presenter badges.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The group in front of the SIGGRAPH Asia 2026 welcome wall](media/sigasia26_group_03.jpg){ width="620" }
+  <figcaption>The group in front of the SIGGRAPH Asia 2026 welcome wall in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
 ## Relevant research works
 Here are relevant research works from the laboratory:
 

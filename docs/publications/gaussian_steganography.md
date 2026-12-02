@@ -192,6 +192,21 @@ Here, we release photographs from our visit to the conference, highlighting part
   <figcaption>Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, Haolong Wang, and Jin-Hyeong Park at dinner in Kuala Lumpur, Malaysia.</figcaption>
 </figure>
 
+<figure markdown>
+  ![Printed instant photographs from SIGGRAPH Asia 2026](media/sigasia26_group_01.jpg){ width="620" }
+  <figcaption>Printed instant photographs of the group at the SIGGRAPH Asia 2026 welcome wall.</figcaption>
+</figure>
+
+<figure markdown>
+  ![Presenter badges from SIGGRAPH Asia 2026](media/sigasia26_group_02.jpg){ width="620" }
+  <figcaption>The group holding their SIGGRAPH Asia 2026 presenter badges.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The group in front of the SIGGRAPH Asia 2026 welcome wall](media/sigasia26_group_03.jpg){ width="620" }
+  <figcaption>The group in front of the SIGGRAPH Asia 2026 welcome wall in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
 ## Related Work
 
 Related projects and papers include:

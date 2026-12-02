@@ -70,7 +70,7 @@ Each photograph links to its project page.
   <div style="margin: 0 0 30px 0;">
     <a href="../../publications/heartian/" style="display: block; line-height: 1.45;">Heartian. Physiology-Aware Relightable Gaussian Head Avatar<br><span style="font-size: 0.85rem; opacity: 0.78;">ACM SIGGRAPH Asia 2026</span></a>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
-      <a href="../../publications/heartian/" style="display: block; line-height: 0;"><img src="../../publications/media/sigasia26_dinner.jpg" alt="Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, Haolong Wang, and Jin-Hyeong Park at dinner in Kuala Lumpur, Malaysia" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="../../publications/heartian/" style="display: block; line-height: 0;"><img src="../../publications/media/heartian_sigasia26_talk_01.jpg" alt="Xiaoyue (Merry) Fan presenting the Heartian talk at SIGGRAPH Asia 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
     </div>
   </div>
 
