@@ -188,6 +188,21 @@ Supplementary Section S7 and Table S3 report the individual results.
 Here, we release photographs from our visit to the conference, highlighting parts of our SIGGRAPH Asia 2026 experience.
 
 <figure markdown>
+  ![Tong Wu presenting the Gaussian Image Steganography talk](media/gaussian_steganography_sigasia26_talk_01.jpg){ width="620" }
+  <figcaption>Tong Wu presenting the Gaussian Image Steganography Technical Communication at SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The three editable Gaussian parameters slide of the talk](media/gaussian_steganography_sigasia26_talk_02.jpg){ width="620" }
+  <figcaption>The talk slide on the three editable parameters, elongation, opacity, and brightness.</figcaption>
+</figure>
+
+<figure markdown>
+  ![The fine-tuning slide of the talk](media/gaussian_steganography_sigasia26_talk_03.jpg){ width="620" }
+  <figcaption>The talk slide on fine-tuning the selected parameter edits.</figcaption>
+</figure>
+
+<figure markdown>
   ![Dinner at SIGGRAPH Asia 2026](media/sigasia26_dinner.jpg){ width="620" }
   <figcaption>Xiaoyue (Merry) Fan, Simeng Qiu, Tong Wu, Haolong Wang, and Jin-Hyeong Park at dinner in Kuala Lumpur, Malaysia.</figcaption>
 </figure>
