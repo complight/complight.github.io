@@ -1,4 +1,4 @@
-# Computational Light Laboratory bridges student potential into scientific success across 2026 with global academic and industrial partners
+# The Computational Light Laboratory in 2026
 
 _Written by [Kaan Akşit](https://kaanaksit.com), 15 December 2026_
 
