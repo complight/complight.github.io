@@ -121,7 +121,7 @@ He also completed his final viva voce examination, and he spent part of the year
 
 ### Complex-Valued 2D Gaussian Representation for Computer-Generated Holography
 !!! example end "[**Complex-Valued 2D Gaussian Representation for Computer-Generated Holography**](../publications/complex_valued_2d_gaussians.md)"
-    Presented by [Yicheng Zhan](https://albertgary.github.io/), [Xiangjun Gao](https://gaoxiangjun.github.io/), [Long Quan](https://home.cse.ust.hk/~quan/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Yicheng Zhan](https://albertgary.github.io/), [Xiangjun Gao](https://gaoxiangjun.github.io/), [Long Quan](https://home.cse.ust.hk/~quan/), and [Kaan Akşit](https://kaanaksit.com)[^@zhan2026complexvalued2d].
 
     Presented at ECCV 2026 in Malmö, Sweden, on 8 to 12 September 2026.
 
@@ -139,7 +139,7 @@ For more technical details, including the manuscript, arXiv preprint, and code, 
 
 ### Complex-Valued Holographic Radiance Fields
 !!! example end "[**Complex-Valued Holographic Radiance Fields**](../publications/complex_valued_holographic_radiance_fields.md)"
-    Presented by [Yicheng Zhan](https://albertgary.github.io/), [Dong-Ha Shin](https://dhsh.in/), [Seung-Hwan Baek](https://www.shbaek.com/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Yicheng Zhan](https://albertgary.github.io/), [Dong-Ha Shin](https://dhsh.in/), [Seung-Hwan Baek](https://www.shbaek.com/), and [Kaan Akşit](https://kaanaksit.com)[^@zhan2026_holographic_radiance_fields].
 
     Published in ACM Transactions on Graphics and presented at ACM SIGGRAPH 2026 in Los Angeles, United States of America, on 19 to 23 July 2026.
 
@@ -162,7 +162,7 @@ Aiden is also a coauthor of [Gaussian Image Steganography via Parameter-Domain K
 
 ### Clustered Codebook Quantization for 2D Gaussian-based Image Compression
 !!! example end "[**Clustered Codebook Quantization for 2D Gaussian-based Image Compression**](../publications/clustercodebook2DGS.md)"
-    Presented by [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com)[^@cheng2026clustered].
 
     Presented under the poster program at ACM SIGGRAPH 2026 in Los Angeles, United States of America, on 19 to 23 July 2026.
 
@@ -187,7 +187,7 @@ She also led [a physiology-aware relightable Gaussian head avatar](../publicatio
 
 ### Compressing Double Phase Holograms using 2D Gaussians
 !!! example end "[**Compressing Double Phase Holograms using 2D Gaussians**](../publications/compressing_double_phase_gs.md)"
-    Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Amrita Mazumdar](https://amritamaz.net/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Amrita Mazumdar](https://amritamaz.net/), and [Kaan Akşit](https://kaanaksit.com)[^@fan2026comdph2dgs].
 
     Presented at the poster program at Eurographics 2026 in Aachen, Germany, on 4 to 8 May 2026.
 
@@ -203,7 +203,7 @@ For more technical details, including the manuscript, poster, and code, visit th
 
 ### 💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar
 !!! example end "[**💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar**](../publications/heartian.md)"
-    Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Jose Echevarria](https://www.jiechevarria.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Jose Echevarria](https://www.jiechevarria.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), and [Kaan Akşit](https://kaanaksit.com)[^@fan2026heartian].
 
     Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -226,7 +226,7 @@ Jihao is also continuing his Ph.D. studies at the University College London unde
 
 ### Text-guided Fine-Grained Video Anomaly Understanding
 !!! example end "[**Text-guided Fine-Grained Video Anomaly Understanding**](../publications/text_guided_video_anomaly_understanding.md)"
-    Presented by [Jihao (Geo) Gu](https://momiji-bit.github.io/), [Kun Li](https://scholar.google.com/citations?user=UQ_bInoAAAAJ), [He Wang](https://drhewang.com/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Jihao (Geo) Gu](https://momiji-bit.github.io/), [Kun Li](https://scholar.google.com/citations?user=UQ_bInoAAAAJ), [He Wang](https://drhewang.com/), and [Kaan Akşit](https://kaanaksit.com)[^@gu2026tvau].
 
     Presented at the Second Workshop on Subtle Visual Computing at CVPR 2026 in Denver, Colorado, United States of America, in June 2026.
 
@@ -249,7 +249,7 @@ In 2026, Tianwen built a learned framework for editing physiological signals in 
 
 ### Editing Physiological Signals in Videos Using Latent Representations
 !!! example end "[**Editing Physiological Signals in Videos Using Latent Representations**](../publications/physiolatent.md)"
-    Presented by [Tianwen Zhou](https://zhoutianwen.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Tianwen Zhou](https://zhoutianwen.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com)[^@zhou2026editing].
 
     Presented at the Second Workshop on Subtle Visual Computing at CVPR 2026 in Denver, Colorado, United States of America, in June 2026.
 
@@ -270,7 +270,7 @@ In 2026, Maha introduced an all-optical scheme for selective target highlighting
 
 ### All-optical selective target highlighting for augmented reality microscopy
 !!! example end "[**All-optical selective target highlighting for augmented reality microscopy**](https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2708)"
-    Authored by [Maha Sahloul](http://linkedin.com/in/maha-sahloul-52501422b), [Kaan Akşit](https://kaanaksit.com), and [M. Fatih Toy](https://biocil.github.io/).
+Authored by [Maha Sahloul](http://linkedin.com/in/maha-sahloul-52501422b), [Kaan Akşit](https://kaanaksit.com), and [M. Fatih Toy](https://biocil.github.io/)[^@sahloul2026_ar_microscopy].
 
     Published in Optics Continuum, Volume 5, Issue 8, in August 2026, and selected as the cover of that issue.
 
@@ -291,7 +291,7 @@ In 2026, Tong led a steganography method that hides messages in the parameters o
 
 ### Gaussian Image Steganography via Parameter-Domain Keyed Embeddings
 !!! example end "[**Gaussian Image Steganography via Parameter-Domain Keyed Embeddings**](../publications/gaussian_steganography.md)"
-    Presented by [Tong Wu](https://tongwu-research.github.io/), [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Tong Wu](https://tongwu-research.github.io/), [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), and [Kaan Akşit](https://kaanaksit.com)[^@wu2026gaussian].
 
     Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -311,7 +311,7 @@ In 2026, Haolong proposed a hologram representation that augments 2D Gaussians w
 
 ### Hologram Representation via Quadratic Phase Gaussian Splatting
 !!! example end "[**Hologram Representation via Quadratic Phase Gaussian Splatting**](https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/)"
-    Presented by [Haolong Wang](https://gsmark36.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Kaan Akşit](https://kaanaksit.com), and [Simeng Qiu](https://qsimeng.github.io/).
+Presented by [Haolong Wang](https://gsmark36.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Kaan Akşit](https://kaanaksit.com), and [Simeng Qiu](https://qsimeng.github.io/)[^@wang2026hologram].
 
     Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -332,7 +332,7 @@ In 2026, Xinyao introduced a prompt-driven evaluation of color accessibility in 
 
 ### Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models
 !!! example end "[**Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models**](../publications/prompt_driven_color_accessibility.md)"
-    Presented by [Xinyao Zhuang](https://www.linkedin.com/in/xinyao-zhuang-silvianz/), [Jose Echevarria](https://www.jiechevarria.com/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Xinyao Zhuang](https://www.linkedin.com/in/xinyao-zhuang-silvianz/), [Jose Echevarria](https://www.jiechevarria.com/), and [Kaan Akşit](https://kaanaksit.com)[^@zhuang2026promptdriven].
 
     Presented at the poster program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -354,7 +354,7 @@ He also defended his master thesis on the same project during the MSc viva day i
 
 ### Automatic Lens Placement for Personalized 3D Printed Eyewear
 !!! example end "[**Automatic Lens Placement for Personalized 3D Printed Eyewear**](https://owenl-520.github.io/eyewear.html)"
-    Presented by [Qian Liu](https://owenl-520.github.io/), [Ziyang Chen](https://ziyang.space/), [Kenan Bektaş](https://www.unisg.ch/en/personenverzeichnis/dc93dc3e-fad5-45ce-a9dd-fa7bf0b64cd9), [Mustafa Doga Dogan](https://www.dogadogan.com/), and [Kaan Akşit](https://kaanaksit.com).
+Presented by [Qian Liu](https://owenl-520.github.io/), [Ziyang Chen](https://ziyang.space/), [Kenan Bektaş](https://www.unisg.ch/en/personenverzeichnis/dc93dc3e-fad5-45ce-a9dd-fa7bf0b64cd9), [Mustafa Doga Dogan](https://www.dogadogan.com/), and [Kaan Akşit](https://kaanaksit.com)[^@liu2026lensplacement].
 
     Presented at the poster program at ACM SCF 2026 in Tokyo, Japan, on 6 to 8 December 2026.
 
@@ -485,3 +485,17 @@ The group is open to the public, and you can become a member by following [this 
 ## Contact Us
 !!! Warning
     Please reach us through [email](mailto:kaanaksit@kaanaksit.com) to provide your feedback and comments.
+
+## High-Beams seminar series
+In 2026, the Computational Light Laboratory organized the High-Beams seminar series, an invited talk series where we host experts across the industry and academia.
+Each session took place on a Wednesday afternoon, from 04:05 pm to 04:55 pm United Kingdom time, in a hybrid format with in-person attendance at Room 402, 169 Euston Road, London, and online attendance through Microsoft Teams.
+By the end of the year, the mailing list had grown to 207 subscribers, and new subscribers can join through [the UCL mailing list page](https://www.mailinglists.ucl.ac.uk/mailman/listinfo/high-beams-seminars).
+
+- **Arjun Teh, Carnegie Mellon University. 11 March 2026.** Computational lens design, from aperture-aware lens design [^@Teh2024ApertureAware] to the automated assembly of compound lenses [^@teh2025_compound_lens].
+- **Hyeonho Jeong, Adobe. 18 March 2026.** Controllability and efficiency in video generation and editing, including Memory-V2V, a memory-augmented video-to-video diffusion model [^@lee2026memory].
+- **Youngjin Kim, Stanford University. 25 March 2026.** Metasurface optical elements for ultrathin cameras, from phase discontinuities to folded lens systems [^@KimSciAdv2024] and non-local metasurfaces [^@Song2021].
+- **Shi Mao, King Abdullah University of Science and Technology. 22 April 2026.** Fovea stacking imaging with dynamic localized aberration correction [^@mao2025fovea].
+- **İpek Öztas, Bilkent University. 29 April 2026.** Practical and controllable 3D generation and reconstruction, including FullCircle [^@foroutan2026fullcircle] and 3D Stylization via Large Reconstruction Model [^@oztas2025_3d_stylization].
+- **Bailin Deng, Cardiff University. 14 October 2026.** Computational optics that designs free-form lens surfaces as triangle meshes to control where light goes, with joint work with Yu Sun and Juyong Zhang [^@sun2025end][^@sun2026double].
+- **Stefanie Mueller, Massachusetts Institute of Technology. 28 October 2026.** Beyond the screen, enabling AI to create, operate, and edit physical objects [^@faruqi2025_mechstyle][^@jin2019_photo_chromeleon].
+- **Alex Chapiro, Meta. 4 November 2026.** Tone mapping and high dynamic range perception for immersive displays [^@chapiro2026aroma][^@chen2025whatishdr].
