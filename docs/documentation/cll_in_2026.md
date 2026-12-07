@@ -124,10 +124,11 @@ Each photograph links to its project page.
 [**Yicheng Zhan**](https://albertgary.github.io/) is a Ph.D. student in the Computational Light Laboratory at the University College London.
 In 2026, Yicheng delivered a first-author complex-valued holography result at ECCV 2026, and a complex-valued holographic radiance field in ACM Transactions on Graphics that was presented at the SIGGRAPH 2026.
 He also completed his final viva voce examination, and he spent part of the year as a research intern at Meta.
+**The complex-valued thread he opened here now runs through several groups.**
 
 ### Complex-Valued 2D Gaussian Representation for Computer-Generated Holography
 !!! example end "[**Complex-Valued 2D Gaussian Representation for Computer-Generated Holography**](../publications/complex_valued_2d_gaussians.md)"
-Presented by [Yicheng Zhan](https://albertgary.github.io/), [Xiangjun Gao](https://gaoxiangjun.github.io/), [Long Quan](https://home.cse.ust.hk/~quan/), and [Kaan Akşit](https://kaanaksit.com)[^@zhan2026complexvalued2d].
+    Presented by [Yicheng Zhan](https://albertgary.github.io/), [Xiangjun Gao](https://gaoxiangjun.github.io/), [Long Quan](https://home.cse.ust.hk/~quan/), and [Kaan Akşit](https://kaanaksit.com)[^@zhan2026complexvalued2d].
 
     Presented at ECCV 2026 in Malmö, Sweden, on 8 to 12 September 2026.
 
@@ -145,7 +146,7 @@ For more technical details, including the manuscript, arXiv preprint, and code, 
 
 ### Complex-Valued Holographic Radiance Fields
 !!! example end "[**Complex-Valued Holographic Radiance Fields**](../publications/complex_valued_holographic_radiance_fields.md)"
-Presented by [Yicheng Zhan](https://albertgary.github.io/), [Dong-Ha Shin](https://dhsh.in/), [Seung-Hwan Baek](https://www.shbaek.com/), and [Kaan Akşit](https://kaanaksit.com)[^@zhan2026_holographic_radiance_fields].
+    Presented by [Yicheng Zhan](https://albertgary.github.io/), [Dong-Ha Shin](https://dhsh.in/), [Seung-Hwan Baek](https://www.shbaek.com/), and [Kaan Akşit](https://kaanaksit.com)[^@zhan2026_holographic_radiance_fields].
 
     Published in ACM Transactions on Graphics and presented at ACM SIGGRAPH 2026 in Los Angeles, United States of America, on 19 to 23 July 2026.
 
@@ -165,10 +166,11 @@ For more technical details, including the manuscript, supplementary materials, a
 In 2026, Aiden led the design of a clustered codebook scheme for compressing 2D Gaussian image representations as part of his bachelor thesis at the University College London.
 His work was presented at ACM SIGGRAPH 2026.
 Aiden is also a coauthor of [Gaussian Image Steganography via Parameter-Domain Keyed Embeddings](../publications/gaussian_steganography.md), a technical communication at ACM SIGGRAPH Asia 2026.
+**Very few undergraduate theses travel that far.**
 
 ### Clustered Codebook Quantization for 2D Gaussian-based Image Compression
 !!! example end "[**Clustered Codebook Quantization for 2D Gaussian-based Image Compression**](../publications/clustercodebook2DGS.md)"
-Presented by [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com)[^@cheng2026clustered].
+    Presented by [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com)[^@cheng2026clustered].
 
     Presented under the poster program at ACM SIGGRAPH 2026 in Los Angeles, United States of America, on 19 to 23 July 2026.
 
@@ -190,10 +192,11 @@ For more technical details, including the manuscript, poster, and code, visit th
 [**Xiaoyue (Merry) Fan**](https://merryxyfan.github.io/) is a Master's student at the University College London and a collaborator in our laboratory.
 In 2026, Merry built a double-phase hologram compression method on 2D Gaussians, and the work was accepted to Eurographics 2026.
 She also led [a physiology-aware relightable Gaussian head avatar](../publications/heartian.md), which was presented at ACM SIGGRAPH Asia 2026.
+**Two very different representation problems in a single Master's year.**
 
 ### Compressing Double Phase Holograms using 2D Gaussians
 !!! example end "[**Compressing Double Phase Holograms using 2D Gaussians**](../publications/compressing_double_phase_gs.md)"
-Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Amrita Mazumdar](https://amritamaz.net/), and [Kaan Akşit](https://kaanaksit.com)[^@fan2026comdph2dgs].
+    Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Amrita Mazumdar](https://amritamaz.net/), and [Kaan Akşit](https://kaanaksit.com)[^@fan2026comdph2dgs].
 
     Presented at the poster program at Eurographics 2026 in Aachen, Germany, on 4 to 8 May 2026.
 
@@ -209,7 +212,7 @@ For more technical details, including the manuscript, poster, and code, visit th
 
 ### 💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar
 !!! example end "[**💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar**](../publications/heartian.md)"
-Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Jose Echevarria](https://www.jiechevarria.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), and [Kaan Akşit](https://kaanaksit.com)[^@fan2026heartian].
+    Presented by [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), [Jose Echevarria](https://www.jiechevarria.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), and [Kaan Akşit](https://kaanaksit.com)[^@fan2026heartian].
 
     Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -229,10 +232,11 @@ For more technical details, including the manuscript, supplementary materials, a
 [**Jihao (Geo) Gu**](https://momiji-bit.github.io/) is a 2025 alumnus of the Computational Light Laboratory who returned as a research intern.
 In 2026, Jihao proposed a text-guided framework for understanding subtle video anomalies, and the work received an honorable mention award at a CVPR 2026 workshop.
 Jihao is also continuing his Ph.D. studies at the University College London under the supervision of [He Wang](https://drhewang.com/).
+**Returning takes confidence, and his anomaly framework shows the payoff.**
 
 ### Text-guided Fine-Grained Video Anomaly Understanding
 !!! example end "[**Text-guided Fine-Grained Video Anomaly Understanding**](../publications/text_guided_video_anomaly_understanding.md)"
-Presented by [Jihao (Geo) Gu](https://momiji-bit.github.io/), [Kun Li](https://scholar.google.com/citations?user=UQ_bInoAAAAJ), [He Wang](https://drhewang.com/), and [Kaan Akşit](https://kaanaksit.com)[^@gu2026tvau].
+    Presented by [Jihao (Geo) Gu](https://momiji-bit.github.io/), [Kun Li](https://scholar.google.com/citations?user=UQ_bInoAAAAJ), [He Wang](https://drhewang.com/), and [Kaan Akşit](https://kaanaksit.com)[^@gu2026tvau].
 
     Presented at the Second Workshop on Subtle Visual Computing at CVPR 2026 in Denver, Colorado, United States of America, in June 2026.
 
@@ -252,10 +256,11 @@ For more technical details, including the manuscript, code, and dataset, visit t
 ## Tianwen Zhou
 [**Tianwen Zhou**](https://zhoutianwen.com/) is a 2025 alumnus of the Computational Light Laboratory.
 In 2026, Tianwen built a learned framework for editing physiological signals in video while preserving visual fidelity, and the work was presented at a CVPR 2026 workshop.
+**He thought carefully about what facial video leaks about people.**
 
 ### Editing Physiological Signals in Videos Using Latent Representations
 !!! example end "[**Editing Physiological Signals in Videos Using Latent Representations**](../publications/physiolatent.md)"
-Presented by [Tianwen Zhou](https://zhoutianwen.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com)[^@zhou2026editing].
+    Presented by [Tianwen Zhou](https://zhoutianwen.com/), [Akshay Paruchuri](https://akshayparuchuri.com/), [Josef Spjut](https://josef.spjut.me/), and [Kaan Akşit](https://kaanaksit.com)[^@zhou2026editing].
 
     Presented at the Second Workshop on Subtle Visual Computing at CVPR 2026 in Denver, Colorado, United States of America, in June 2026.
 
@@ -273,10 +278,11 @@ For more technical details, including the manuscript, arXiv preprint, and code, 
 ## Maha Sahloul
 [**Maha Sahloul**](http://linkedin.com/in/maha-sahloul-52501422b) is a Master's student at Medipol University and a collaborator in our laboratory.
 In 2026, Maha introduced an all-optical scheme for selective target highlighting in augmented reality microscopy, and the work was selected as the cover of an Optica journal issue.
+**No per-frame computation and no tracking algorithm, just physics doing the work.**
 
 ### All-optical selective target highlighting for augmented reality microscopy
 !!! example end "[**All-optical selective target highlighting for augmented reality microscopy**](https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2708)"
-Authored by [Maha Sahloul](http://linkedin.com/in/maha-sahloul-52501422b), [Kaan Akşit](https://kaanaksit.com), and [M. Fatih Toy](https://biocil.github.io/)[^@sahloul2026_ar_microscopy].
+    Authored by [Maha Sahloul](http://linkedin.com/in/maha-sahloul-52501422b), [Kaan Akşit](https://kaanaksit.com), and [M. Fatih Toy](https://biocil.github.io/)[^@sahloul2026_ar_microscopy].
 
     Published in Optics Continuum, Volume 5, Issue 8, in August 2026, and selected as the cover of that issue.
 
@@ -294,10 +300,11 @@ For the full article, visit the [publisher site](https://opg.optica.org/optcon/a
 ## Tong Wu
 [**Tong Wu**](https://tongwu-research.github.io/) is a BSc student at East China University of Science and Technology and a collaborator in the Computational Light Laboratory.
 In 2026, Tong led a steganography method that hides messages in the parameters of 2D Gaussian image representations, and the work was presented at ACM SIGGRAPH Asia 2026.
+**Rank does not limit ideas.**
 
 ### Gaussian Image Steganography via Parameter-Domain Keyed Embeddings
 !!! example end "[**Gaussian Image Steganography via Parameter-Domain Keyed Embeddings**](../publications/gaussian_steganography.md)"
-Presented by [Tong Wu](https://tongwu-research.github.io/), [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), and [Kaan Akşit](https://kaanaksit.com)[^@wu2026gaussian].
+    Presented by [Tong Wu](https://tongwu-research.github.io/), [Runze (Aiden) Cheng](https://aidcheng.github.io/), [Xiaoyue (Merry) Fan](https://merryxyfan.github.io/), and [Kaan Akşit](https://kaanaksit.com)[^@wu2026gaussian].
 
     Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -314,10 +321,11 @@ For more technical details, including the manuscript, supplementary materials, a
 ## Haolong Wang
 [**Haolong Wang**](https://gsmark36.github.io/) is a Ph.D. student at Swansea University and a collaborator in the Computational Light Laboratory.
 In 2026, Haolong proposed a hologram representation that augments 2D Gaussians with a learnable quadratic phase, and the work was presented at ACM SIGGRAPH Asia 2026.
+**Elegance over scale, with a frequency-domain analysis to back it up.**
 
 ### Hologram Representation via Quadratic Phase Gaussian Splatting
 !!! example end "[**Hologram Representation via Quadratic Phase Gaussian Splatting**](https://gsmark36.github.io/complex-valued-quadratic-phase-gaussian/)"
-Presented by [Haolong Wang](https://gsmark36.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Kaan Akşit](https://kaanaksit.com), and [Simeng Qiu](https://qsimeng.github.io/)[^@wang2026hologram].
+    Presented by [Haolong Wang](https://gsmark36.github.io/), [Yicheng Zhan](https://albertgary.github.io/), [Kaan Akşit](https://kaanaksit.com), and [Simeng Qiu](https://qsimeng.github.io/)[^@wang2026hologram].
 
     Presented at the Technical Communications program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -335,10 +343,11 @@ For more technical details, including the manuscript, supplementary materials, a
 ## Xinyao Zhuang
 [**Xinyao Zhuang**](https://www.linkedin.com/in/xinyao-zhuang-silvianz/) is a Master's student at the University College London and a 2025 alumnus of the laboratory.
 In 2026, Xinyao introduced a prompt-driven evaluation of color accessibility in diffusion-based image generation, and the work was presented at ACM SIGGRAPH Asia 2026.
+**Her CVDLoss metric found that the prompts do not reliably help.**
 
 ### Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models
 !!! example end "[**Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models**](../publications/prompt_driven_color_accessibility.md)"
-Presented by [Xinyao Zhuang](https://www.linkedin.com/in/xinyao-zhuang-silvianz/), [Jose Echevarria](https://www.jiechevarria.com/), and [Kaan Akşit](https://kaanaksit.com)[^@zhuang2026promptdriven].
+    Presented by [Xinyao Zhuang](https://www.linkedin.com/in/xinyao-zhuang-silvianz/), [Jose Echevarria](https://www.jiechevarria.com/), and [Kaan Akşit](https://kaanaksit.com)[^@zhuang2026promptdriven].
 
     Presented at the poster program at ACM SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia, on 1 to 4 December 2026.
 
@@ -357,10 +366,11 @@ For more technical details, including the manuscript, poster, arXiv preprint, an
 [**Qian Liu**](https://owenl-520.github.io/) is a Master's student at the University College London.
 In 2026, Qian built a pipeline that automatically places lenses in 3D printed eyewear from smartphone photographs of a face, and the work was presented at ACM SCF 2026.
 He also defended his master thesis on the same project during the MSc viva day in September.
+**A pipeline with a happy ending.**
 
 ### Automatic Lens Placement for Personalized 3D Printed Eyewear
 !!! example end "[**Automatic Lens Placement for Personalized 3D Printed Eyewear**](https://owenl-520.github.io/eyewear.html)"
-Presented by [Qian Liu](https://owenl-520.github.io/), [Ziyang Chen](https://ziyang.space/), [Kenan Bektaş](https://www.unisg.ch/en/personenverzeichnis/dc93dc3e-fad5-45ce-a9dd-fa7bf0b64cd9), [Mustafa Doga Dogan](https://www.dogadogan.com/), and [Kaan Akşit](https://kaanaksit.com)[^@liu2026lensplacement].
+    Presented by [Qian Liu](https://owenl-520.github.io/), [Ziyang Chen](https://ziyang.space/), [Kenan Bektaş](https://www.unisg.ch/en/personenverzeichnis/dc93dc3e-fad5-45ce-a9dd-fa7bf0b64cd9), [Mustafa Doga Dogan](https://www.dogadogan.com/), and [Kaan Akşit](https://kaanaksit.com)[^@liu2026lensplacement].
 
     Presented at the poster program at ACM SCF 2026 in Tokyo, Japan, on 6 to 8 December 2026.
 
@@ -501,6 +511,8 @@ By the end of the year, the mailing list had grown to 207 subscribers, and new s
 We host a Slack group with more than 250 members.
 This Slack group focuses on the topics of rendering, perception, displays and cameras.
 The group is open to the public, and you can become a member by following [this link](../outreach/index.md).
+
+And to the reader wondering whether they belong here, the answer is probably yes. The Slack group is open and the seminar mailing list is free. The laboratory also has a habit of taking students from unusual places and giving them leading venues. What we look for is curiosity that survives a failed experiment, and the patience to ship something real. 2026 was an unusually strong year. We expect the next one to be stranger.
 
 ## Contact Us
 !!! Warning
