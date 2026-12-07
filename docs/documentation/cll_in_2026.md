@@ -477,15 +477,6 @@ Group photographs from the viva day.
   ![](./msc_sidc_vivas/msc_sidc_vivas_group_003.jpg){ width="400", align=left }
 </figure>
 
-## Outreach
-We host a Slack group with more than 250 members.
-This Slack group focuses on the topics of rendering, perception, displays and cameras.
-The group is open to the public, and you can become a member by following [this link](../outreach/index.md).
-
-## Contact Us
-!!! Warning
-    Please reach us through [email](mailto:kaanaksit@kaanaksit.com) to provide your feedback and comments.
-
 ## High-Beams seminar series
 In 2026, the Computational Light Laboratory organized the High-Beams seminar series, an invited talk series where we host experts across the industry and academia.
 Each session took place on a Wednesday afternoon, from 04:05 pm to 04:55 pm United Kingdom time, in a hybrid format with in-person attendance at Room 402, 169 Euston Road, London, and online attendance through Microsoft Teams.
@@ -499,3 +490,12 @@ By the end of the year, the mailing list had grown to 207 subscribers, and new s
 - **Bailin Deng, Cardiff University. 14 October 2026.** Computational optics that designs free-form lens surfaces as triangle meshes to control where light goes, with joint work with Yu Sun and Juyong Zhang [^@sun2025end][^@sun2026double].
 - **Stefanie Mueller, Massachusetts Institute of Technology. 28 October 2026.** Beyond the screen, enabling AI to create, operate, and edit physical objects [^@faruqi2025_mechstyle][^@jin2019_photo_chromeleon].
 - **Alex Chapiro, Meta. 4 November 2026.** Tone mapping and high dynamic range perception for immersive displays [^@chapiro2026aroma][^@chen2025whatishdr].
+
+## Outreach
+We host a Slack group with more than 250 members.
+This Slack group focuses on the topics of rendering, perception, displays and cameras.
+The group is open to the public, and you can become a member by following [this link](../outreach/index.md).
+
+## Contact Us
+!!! Warning
+    Please reach us through [email](mailto:kaanaksit@kaanaksit.com) to provide your feedback and comments.
