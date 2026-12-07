@@ -2,6 +2,12 @@
 
 _Written by [Kaan Akşit](https://kaanaksit.com), 15 December 2026_
 
+_We suggest listening to the podcast version of this article, in which two synthetic voices discuss the year in review._
+
+<audio controls="controls" style="width: 100%;">
+    <source type="audio/mp3" src="../cll_in_2026_podcast.mp3"></source>
+</audio>
+
 ## A year at a glance: 2026
 <center>
 <img height="100" width="100" src="../../media/acm_siggraph_asia_2026_mark.png" class="off-glb">
