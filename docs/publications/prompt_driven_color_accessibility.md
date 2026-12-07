@@ -77,6 +77,16 @@ Applying CVDLoss to the model outputs shows that accessibility-focused prompts d
 Here, we release photographs from our visit to the conference, highlighting parts of our SIGGRAPH Asia 2026 experience.
 
 <figure markdown>
+  ![Xinyao Zhuang presenting her poster at SIGGRAPH Asia 2026](media/prompt_driven_color_accessibility_sigasia26_poster_01.jpg){ width="620" }
+  <figcaption>Xinyao Zhuang presenting the Prompt-Driven Color Accessibility poster in the Human-Computer Interaction program at SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia.</figcaption>
+</figure>
+
+<figure markdown>
+  ![Xinyao Zhuang showing generated images alongside her poster](media/prompt_driven_color_accessibility_sigasia26_poster_02.jpg){ width="620" }
+  <figcaption>Xinyao Zhuang showing the generated image grids alongside her poster at SIGGRAPH Asia 2026.</figcaption>
+</figure>
+
+<figure markdown>
   ![Printed instant photographs from SIGGRAPH Asia 2026](media/sigasia26_group_01.jpg){ width="620" }
   <figcaption>Printed instant photographs of the group at the SIGGRAPH Asia 2026 welcome wall.</figcaption>
 </figure>
