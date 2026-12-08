@@ -32,7 +32,7 @@ We are also grateful to Anthropic for a $10,000 credit donation.
 We used these credits to run experiments with the most advanced models, including Claude Fable 5.2.
 
 Kaan also represents the laboratory on the wider stage.
-The year brought an invited talk at the Society of Information Display Display Week 2026, an invited talk and a panel at the Frontiers in Optics 2026, an invited webinar for the Optica student chapter of California Polytechnic State University, an invited seminar at Cardiff University, short talks at the UCL Photonics Society X Thorlabs event, an invited talk at the Voices of XR speaker series at the University of Rochester, and articles for Optica.
+The year brought an invited talk at the Society of Information Display Display Week 2026, an invited talk and a panel at the Frontiers in Optics 2026, an invited webinar for the Optica student chapter of California Polytechnic State University, an invited seminar at Cardiff University, short talks at the UCL Photonics Society X Thorlabs event, an invited talk at the Voices of XR speaker series at the University of Rochester, a presentation of the laboratory's work at the offices of Anthropic in London, and articles for Optica.
 
 This document introduces a selection of our 2026 work and the people behind it.
 Our stories are not limited to those reported here, and many more remain in the works.
@@ -116,6 +116,14 @@ Each photograph links to its project page.
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
       <a href="../../publications/prompt_driven_color_accessibility/" style="display: block; line-height: 0;"><img src="../../publications/media/prompt_driven_color_accessibility_sigasia26_poster_01.jpg" alt="Xinyao Zhuang presenting her poster at SIGGRAPH Asia 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
       <a href="../../publications/prompt_driven_color_accessibility/" style="display: block; line-height: 0;"><img src="../../publications/media/prompt_driven_color_accessibility_sigasia26_poster_02.jpg" alt="Xinyao Zhuang showing generated images alongside her poster at SIGGRAPH Asia 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+    </div>
+  </div>
+
+  <div style="margin: 0 0 30px 0;">
+    <a href="https://owenl-520.github.io/eyewear.html" style="display: block; line-height: 1.45;">Automatic Lens Placement for Personalized 3D Printed Eyewear<br><span style="font-size: 0.85rem; opacity: 0.78;">ACM SCF 2026</span></a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px;">
+      <a href="https://owenl-520.github.io/eyewear.html" style="display: block; line-height: 0;"><img src="../../publications/media/eyewear_scf26_poster_01.jpg" alt="Mustafa Doğa Doğan and Qian Liu at their poster for Automatic Lens Placement for Personalized 3D Printed Eyewear at ACM SCF 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
+      <a href="https://owenl-520.github.io/eyewear.html" style="display: block; line-height: 0;"><img src="../../publications/media/eyewear_scf26_poster_02.jpg" alt="Mustafa Doğa Doğan and Qian Liu presenting their poster at ACM SCF 2026" style="width: 100%; height: 240px; object-fit: cover; border-radius: 6px; display: block;" loading="lazy"></a>
     </div>
   </div>
 </div>
@@ -422,6 +430,14 @@ Kaan presented an invited seminar titled **The Hologram as a Scene. Basics of Co
 
 ### Invited talk at the Voices of XR speaker series at the University of Rochester
 Kaan presented an invited talk titled **The Hologram as a Scene. Basics of Computer Generated Holography and the Rise of Gaussian Splatting** on 2 December 2026 at the [Voices of XR speaker series](https://events.rochester.edu/event/voices-of-xr-kaan-aksit) at the University of Rochester.
+
+### Event at the offices of Anthropic in London
+Kaan presented the work of the Computational Light Laboratory at an event held at the offices of [Anthropic](https://www.anthropic.com/) in London on 8 December 2026.
+Anthropic has also supported the laboratory with a $10,000 credit donation, which we used to run experiments with the most advanced models, including Claude Fable 5.2.
+
+<figure markdown>
+  ![Kaan Akşit presenting the work of the Computational Light Laboratory at the offices of Anthropic in London](./anthropic_london_event_2026/anthropic_london_event_01.jpg){ width="400", align=left }
+</figure>
 
 ### Articles for Optica
 Kaan also co-wrote two articles for the Optica Intelligent Interfaces and Display Technology group, together with [Kai-Han Chang](https://scholar.google.com/citations?user=qaKcyrYAAAAJ&hl=en), [Andrzej Kaczorowski](https://www.drandrzejka.com/), and [Yuge (Esther) Huang](https://www.linkedin.com/in/yuge-esther-huang-730740124/).
