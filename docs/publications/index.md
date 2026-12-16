@@ -14,8 +14,8 @@
 and [Kaan Akşit](https://kaanaksit.com)
 
 <span style="white-space:nowrap">:material-web: [Project site](holographic_steganography.md)</span>
-<span style="white-space:nowrap">:material-newspaper-variant: [Manuscript](https://jinpark.art/files/holographic-steganography-manuscript.pdf)</span>
-<span style="white-space:nowrap">:material-newspaper-variant: [Supplementary](https://jinpark.art/files/holographic-steganography-supplement.pdf)</span>
+<span style="white-space:nowrap">:material-newspaper-variant: [Manuscript](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf)</span>
+<span style="white-space:nowrap">:material-newspaper-variant: [Supplementary](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Supplementary_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf)</span>
 <span style="white-space:nowrap">:material-file-code: [Code](holographic_steganography.md#code)</span>
 <span style="white-space:nowrap">:material-open-in-new: [DOI](https://doi.org/10.1364/OL.619733)</span>
 
