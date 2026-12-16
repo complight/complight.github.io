@@ -21,8 +21,8 @@
 
 ## Resources
 
-<span style="white-space:nowrap">:material-newspaper-variant: [Manuscript](https://jinpark.art/files/holographic-steganography-manuscript.pdf)</span>
-<span style="white-space:nowrap">:material-newspaper-variant: [Supplementary](https://jinpark.art/files/holographic-steganography-supplement.pdf)</span>
+<span style="white-space:nowrap">:material-newspaper-variant: [Manuscript](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf)</span>
+<span style="white-space:nowrap">:material-newspaper-variant: [Supplementary](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Supplementary_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf)</span>
 <span style="white-space:nowrap">:material-file-code: [Code](#code)</span>
 <span style="white-space:nowrap">:material-open-in-new: [DOI](https://doi.org/10.1364/OL.619733)</span>
 
@@ -179,7 +179,7 @@ A Gaussian describes a smooth region. Modulating it with a cosine lets a single 
 
 The orange box marks the 48 × 48 detail at +2.5 mm. Both fits use 384,000 parameters per patch. [View spectra with axes and a shared dB scale](media/holographic_steganography/fit-spectra.png).
 
-To isolate the effect of cosine modulation, we fitted each hologram twice from the same initialization, once with modulation and once without. Modulation improved focal-plane PSNR before embedding on all 30 holograms. Mean PSNR rose from 41.68 to **43.91 dB**. [Supplementary Table S17](https://jinpark.art/files/holographic-steganography-supplement.pdf#page=12).
+To isolate the effect of cosine modulation, we fitted each hologram twice from the same initialization, once with modulation and once without. Modulation improved focal-plane PSNR before embedding on all 30 holograms. Mean PSNR rose from 41.68 to **43.91 dB**. [Supplementary Table S17](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Supplementary_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf#page=12).
 
 ## Results
 
@@ -217,7 +217,7 @@ We recovered **all 4,500 messages** after saving and reloading the fitted parame
 
 ### Fitting time
 
-At 10,000 updates per component on an RTX 5090, fitting took 41.56 s for optimized Gabor Splatting and 27.42 s for GaussianImage on average. With a fixed budget of 30 s per hologram, optimized Gabor Splatting achieved higher reconstruction PSNR on 19 of 20 holograms, with a mean gain of **4.97 dB**. [Supplementary Tables S18–S19](https://jinpark.art/files/holographic-steganography-supplement.pdf#page=12).
+At 10,000 updates per component on an RTX 5090, fitting took 41.56 s for optimized Gabor Splatting and 27.42 s for GaussianImage on average. With a fixed budget of 30 s per hologram, optimized Gabor Splatting achieved higher reconstruction PSNR on 19 of 20 holograms, with a mean gain of **4.97 dB**. [Supplementary Tables S18–S19](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Supplementary_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf#page=12).
 
 ## Code
 
