@@ -2,6 +2,34 @@
 
 ## 2026
 
+<div style="float: left; width:min(40%, 200px); margin-right:1em;" class="boxed">
+<img align="left" src="media/holographic_steganography/method.png" width="200" alt="Double-phase decomposition, Gabor fitting and keyed embedding"/>
+</div>
+**Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations**
+
+<img src="../badges/optics_letters.svg" class="off-glb skip-lightbox" alt="Optics Letters">
+
+[Jin-Hyeong Park](https://jinpark.art/),
+[Yicheng Zhan](https://albertgary.github.io/),
+and [Kaan Akşit](https://kaanaksit.com)
+
+:material-web: [Project site](holographic_steganography.md)
+:material-newspaper-variant: [Manuscript](https://jinpark.art/files/holographic-steganography-manuscript.pdf)
+:material-newspaper-variant: [Supplementary material](https://jinpark.art/files/holographic-steganography-supplement.pdf)
+:material-open-in-new: [DOI](https://doi.org/10.1364/OL.619733)
+
+??? info ":material-tag-text: BibTeX"
+
+    <pre><code>&#64;article{park2026hologram,
+      author    = {Park, Jin-Hyeong and Zhan, Yicheng and Ak{\c{s}}it, Kaan},
+      title     = {{Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations}},
+      journal   = {Optics Letters},
+      year      = {2026},
+      publisher = {Optica Publishing Group},
+      doi       = {10.1364/OL.619733}
+    }</code></pre>
+<br clear="left"/>
+
 <div style="float: left; height:340px;" class="boxed">
 <img align="left" src="media/eyewear_lens_placement_teaser.png" width="200" alt=""/>
 </div>

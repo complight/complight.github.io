@@ -24,6 +24,17 @@
       <div class="slide">
         <div style="text-align: center;">
         <h3>
+        <a href="publications/holographic_steganography/">
+        <b>Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations</b>
+        </a>
+        </h3>
+        <h5><b>Optics Letters, 2026</b></h5>
+        <img width="560" src="publications/media/holographic_steganography/hardware.png" class="off-glb skip-lightbox" alt="Optical captures before and after embedding 100 bits">
+        </div>
+      </div>
+      <div class="slide">
+        <div style="text-align: center;">
+        <h3>
         <a href="publications/heartian/">
         <b>💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar</b>
         </a>

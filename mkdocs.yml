@@ -40,6 +40,7 @@ nav:
   - Publications:
     - List of publications: 'publications/index.md'
     - Highlighted works:
+      - 'Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations': 'publications/holographic_steganography.md'
       - '💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar': 'publications/heartian.md'
       - 'Gaussian Image Steganography via Parameter-Domain Keyed Embeddings': 'publications/gaussian_steganography.md'
       - 'Prompt-Driven Color Accessibility Evaluation in Diffusion-based Image Generation Models': 'publications/prompt_driven_color_accessibility.md'
