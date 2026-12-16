@@ -28,8 +28,8 @@
         <b>Double-Phase Hologram Steganography using Keyed Gabor Splatting Representations</b>
         </a>
         </h3>
-        <h5><b>Optics Letters, 2026</b></h5>
-        <img width="560" src="publications/media/holographic_steganography/hardware.png" class="off-glb skip-lightbox" alt="Optical captures before and after embedding 100 bits">
+        <h5><b>Optics Letters, 2027</b></h5>
+        <img width="600" style="width:min(100% - 92px, 73%, 600px)" src="publications/media/holographic_steganography/teaser.svg" class="off-glb skip-lightbox" alt="We fit the input hologram with Gabor primitives and use a shared key to embed 1011 in the high-value component. The updated fit reconstructs the lighthouse. The same key recovers 1011 from the saved parameters.">
         </div>
       </div>
       <div class="slide">
