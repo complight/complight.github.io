@@ -23,7 +23,7 @@
 
 <span style="white-space:nowrap">:material-newspaper-variant: [Manuscript](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf)</span>
 <span style="white-space:nowrap">:material-newspaper-variant: [Supplementary](https://www.kaanaksit.com/assets/pdf/ParkEtAl_OpticsLetters2027_Supplementary_Double_phase_hologram_steganography_using_keyed_gabor_splatting_representations.pdf)</span>
-<span style="white-space:nowrap">:material-file-code: [Code](#code)</span>
+<span style="white-space:nowrap">:material-file-code: [Code](https://github.com/complight/holographic_steganography)</span>
 <span style="white-space:nowrap">:material-open-in-new: [DOI](https://doi.org/10.1364/OL.619733)</span>
 
 ??? info ":material-tag-text: BibTeX"
