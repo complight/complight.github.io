@@ -58,8 +58,27 @@ function setUpCarousel(carousel) {
   carousel.addEventListener('mouseout', () => {
     autoInterval = setInterval(autoAdvance, 1000);
   });
+
+  return () => clearInterval(autoInterval);
 }
 
-const carousels = document.querySelectorAll('[data-carousel]');
-carousels.forEach(setUpCarousel);
+const activeCarousels = new Map();
 
+function syncCarousels() {
+  for (const [carousel, stop] of activeCarousels) {
+    if (!carousel.isConnected) {
+      stop();
+      activeCarousels.delete(carousel);
+    }
+  }
+
+  document.querySelectorAll('[data-carousel]').forEach(carousel => {
+    if (!activeCarousels.has(carousel)) {
+      activeCarousels.set(carousel, setUpCarousel(carousel));
+    }
+  });
+}
+
+// Instant navigation replaces the page container directly under <body>.
+syncCarousels();
+new MutationObserver(syncCarousels).observe(document.body, { childList: true });
